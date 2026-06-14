@@ -12,3 +12,17 @@ This repository contains my personal notes while learning python, Networking, au
 -System automations
 -Natworking
 -Cybersecurity tools
+
+# Laibrary
+
+# Streamlit
+Used to build the web interface of IDS Project.
+
+# Pandas
+Used to read CSV files and process datasets.
+
+# JSON
+Used to store settings, attack signatures and labales.
+
+# Pathlib
+Used to manege file paths safely and cleanly.
